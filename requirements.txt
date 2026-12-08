@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+librosa
+# Optional, only for --backend demucs and --beats beat_this:
+# torch
+# demucs
+# beat_this
