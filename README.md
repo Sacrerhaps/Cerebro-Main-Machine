@@ -4,6 +4,8 @@
 
 A browser cockpit for one recorded track. A synchronized player drives six panels: energy per component, key, tempo, chords with a chroma wheel, live spectrum and vocal flow. Every panel except the spectrum reads JSON that Python scripts in `scripts/` produce offline. The browser does not estimate anything about the music.
 
+![Cerebro cockpit with the demo track playing: energy, key, tempo, chords, spectrum and vocal flow panels](docs/images/cockpit.png)
+
 ## Why it exists
 
 Cerebro treats audio analysis as a measurement. An instrument can be silent. It should not be confidently wrong. So each number here has a gate, and when the gate closes the panel says so instead of printing a guess.
