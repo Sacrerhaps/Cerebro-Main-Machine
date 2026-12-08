@@ -1,6 +1,6 @@
 # Cerebro Main Machine
 
-[![ci](https://github.com/Sacrerhaps/cerebro-main-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/cerebro-main-machine/actions/workflows/ci.yml)
+[![ci](https://github.com/Sacrerhaps/Cerebro-Main-Machine/actions/workflows/ci.yml/badge.svg)](https://github.com/Sacrerhaps/Cerebro-Main-Machine/actions/workflows/ci.yml)
 
 A browser cockpit for one recorded track. A synchronized player drives six panels: energy per component, key, tempo, chords with a chroma wheel, live spectrum and vocal flow. Every panel except the spectrum reads JSON that Python scripts in `scripts/` produce offline. The browser does not estimate anything about the music.
 
